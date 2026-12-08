@@ -10,3 +10,6 @@ kaggle.json
 .venv/
 hari.venv/
 __pycache__/
+# derived from course notes; rebuild with: python3 tutor/rag.py build
+tutor/index.npy
+app/tutor.db*

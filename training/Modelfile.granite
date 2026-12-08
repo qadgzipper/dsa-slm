@@ -1,0 +1,10 @@
+FROM ../granite-dsa.Q4_K_M.gguf
+
+TEMPLATE """{{- range .Messages }}<|start_of_role|>{{ .Role }}<|end_of_role|>{{ .Content }}<|end_of_text|>
+{{ end }}<|start_of_role|>assistant<|end_of_role|>"""
+
+SYSTEM """You are a data structures tutor for placements and exams."""
+PARAMETER stop "<|end_of_text|>"
+PARAMETER stop "<|start_of_role|>"
+PARAMETER temperature 0.3
+PARAMETER num_ctx 4096

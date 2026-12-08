@@ -1,0 +1,1121 @@
+[{"stream_name":"stderr","time":6.990007629,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":6.990046692,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":7.914301818,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.914328467,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.914333024,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.914336545,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.495984788,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.496010233,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.496017106,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.496031979,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":27.520045542,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":27.520074519,"data":"gradio-client 2.7.2 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.52007959,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.520083549,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":27.520087445,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stderr","time":58.654617226,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":58.654648885,"data":"\n"}
+,{"stream_name":"stderr","time":58.654652776,"data":"`torch_dtype` is deprecated! Use `dtype` instead!\n"}
+,{"stream_name":"stderr","time":73.309327331,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":73.309375318,"data":"I0000 00:00:1796736987.928895      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":73.511890094,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":73.511916622,"data":"I0000 00:00:1796736987.928895      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":73.511922526,"data":"\n"}
+,{"stream_name":"stderr","time":73.511927378,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":73.511932533,"data":"I0000 00:00:1796736987.928895      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":139.102042233,"data":"\u001b[0mqwen2 3.085938688 B params\n"}
+,{"stream_name":"stdout","time":139.102084227,"data":"289 pairs {'code': 258, 'mcq': 31}\n"}
+,{"stream_name":"stdout","time":143.197995846,"data":"A stack follows the Last In First Out (LIFO) principle, meaning the last element added is the first to be removed. A queue follows the First In First Out (FIFO) principle, where the first element added is the first to be removed.\n"}
+,{"stream_name":"stderr","time":149.714253675,"data":"The model is already on multiple devices. Skipping the move to device specified in `args`.\n"}
+,{"stream_name":"stderr","time":149.714292711,"data":"\n"}
+,{"stream_name":"stderr","time":149.71444,"data":"The model is already on multiple devices. Skipping the move to device specified in `args`.\n"}
+,{"stream_name":"stderr","time":150.224405993,"data":"The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None}.\n"}
+,{"stream_name":"stderr","time":150.224439826,"data":"\n"}
+,{"stream_name":"stderr","time":150.224445134,"data":"The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'bos_token_id': None}.\n"}
+,{"stream_name":"stderr","time":151.336673322,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None\n"}
+,{"stream_name":"stderr","time":151.336701696,"data":"  check_backward_validity(args)\n"}
+,{"stream_name":"stderr","time":151.336705404,"data":"\n"}
+,{"stream_name":"stderr","time":151.336708306,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None\n"}
+,{"stream_name":"stderr","time":151.336711666,"data":"  check_backward_validity(args)\n"}
+,{"stream_name":"stderr","time":1473.26969476,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in /kaggle/input/datasets/thirukkumaransv/dsa-slm-model - will assume that the vocabulary was not modified.\n"}
+,{"stream_name":"stderr","time":1473.269750749,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1473.269754736,"data":"\n"}
+,{"stream_name":"stderr","time":1473.269757803,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in /kaggle/input/datasets/thirukkumaransv/dsa-slm-model - will assume that the vocabulary was not modified.\n"}
+,{"stream_name":"stderr","time":1473.269761127,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":1474.937701367,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None\n"}
+,{"stream_name":"stderr","time":1474.937736944,"data":"  check_backward_validity(args)\n"}
+,{"stream_name":"stderr","time":1474.937743074,"data":"\n"}
+,{"stream_name":"stderr","time":1474.937747333,"data":"/usr/local/lib/python3.13/dist-packages/torch/utils/checkpoint.py:232: UserWarning: None of the inputs have requires_grad=True. Gradients will be None\n"}
+,{"stream_name":"stderr","time":1474.937751699,"data":"  check_backward_validity(args)\n"}
+,{"stream_name":"stderr","time":2108.203027395,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in /kaggle/input/datasets/thirukkumaransv/dsa-slm-model - will assume that the vocabulary was not modified.\n"}
+,{"stream_name":"stderr","time":2108.20308061,"data":"  warnings.warn(\n"}
+,{"stream_name":"stderr","time":2108.203087077,"data":"\n"}
+,{"stream_name":"stderr","time":2108.203090695,"data":"/usr/local/lib/python3.13/dist-packages/peft/utils/save_and_load.py:286: UserWarning: Could not find a config file in /kaggle/input/datasets/thirukkumaransv/dsa-slm-model - will assume that the vocabulary was not modified.\n"}
+,{"stream_name":"stderr","time":2108.20309489,"data":"  warnings.warn(\n"}
+,{"stream_name":"stdout","time":2114.223757325,"data":"A stack is a Last-In-First-Out (LIFO) data structure, meaning the last element added is the first to be removed. A queue is a First-In-First-Out (FIFO) data structure, where the first element added is the first to be removed.\n"}
+,{"stream_name":"stdout","time":2114.223799341,"data":"-----\n"}
+,{"stream_name":"stdout","time":2127.792292282,"data":"```python\n"}
+,{"stream_name":"stdout","time":2127.79232994,"data":"from typing import List\n"}
+,{"stream_name":"stdout","time":2127.792334639,"data":"\n"}
+,{"stream_name":"stdout","time":2127.792337921,"data":"class Solution:\n"}
+,{"stream_name":"stdout","time":2127.7923412,"data":"    def containsDuplicate(self, nums: List[int]) -\u003e bool:\n"}
+,{"stream_name":"stdout","time":2127.792344863,"data":"        # Using a set to track seen numbers\n"}
+,{"stream_name":"stdout","time":2127.79234832,"data":"        seen = set()\n"}
+,{"stream_name":"stdout","time":2127.792351467,"data":"        for num in nums:\n"}
+,{"stream_name":"stdout","time":2127.792354751,"data":"            if num in seen:\n"}
+,{"stream_name":"stdout","time":2127.79235802,"data":"                return True\n"}
+,{"stream_name":"stdout","time":2127.792361097,"data":"            seen.add(num)\n"}
+,{"stream_name":"stdout","time":2127.792364262,"data":"        return False\n"}
+,{"stream_name":"stdout","time":2127.7923675,"data":"```\n"}
+,{"stream_name":"stdout","time":2127.792370635,"data":"\n"}
+,{"stream_name":"stdout","time":2127.792374381,"data":"This solution uses a set to keep track of the numbers we have seen so far. As we iterate through the list, we check if the current number is already in the set. If it is, we return `True` because we have found a duplicate. If not, we add the number to the set. If we finish the loop without finding any duplicates, we return `False`.\n"}
+,{"stream_name":"stdout","time":2136.309114199,"data":"total 5.8G\r\n"}
+,{"stream_name":"stdout","time":2136.309148389,"data":"-rw-r--r-- 1 root root  605 Dec  8 14:10 added_tokens.json\r\n"}
+,{"stream_name":"stdout","time":2136.30915732,"data":"-rw-r--r-- 1 root root 2.5K Dec  8 14:10 chat_template.jinja\r\n"}
+,{"stream_name":"stdout","time":2136.309160377,"data":"-rw-r--r-- 1 root root 1.6K Dec  8 14:10 config.json\r\n"}
+,{"stream_name":"stdout","time":2136.309163244,"data":"-rw-r--r-- 1 root root  131 Dec  8 14:10 generation_config.json\r\n"}
+,{"stream_name":"stdout","time":2136.309166107,"data":"-rw-r--r-- 1 root root 1.6M Dec  8 14:10 merges.txt\r\n"}
+,{"stream_name":"stdout","time":2136.309168939,"data":"-rw------- 1 root root 4.7G Dec  8 14:10 model-00001-of-00002.safetensors\r\n"}
+,{"stream_name":"stdout","time":2136.30917168,"data":"-rw------- 1 root root 1.2G Dec  8 14:10 model-00002-of-00002.safetensors\r\n"}
+,{"stream_name":"stdout","time":2136.309174357,"data":"-rw-r--r-- 1 root root  35K Dec  8 14:10 model.safetensors.index.json\r\n"}
+,{"stream_name":"stdout","time":2136.30917708,"data":"-rw-r--r-- 1 root root  613 Dec  8 14:10 special_tokens_map.json\r\n"}
+,{"stream_name":"stdout","time":2136.30918763,"data":"-rw-r--r-- 1 root root 4.6K Dec  8 14:10 tokenizer_config.json\r\n"}
+,{"stream_name":"stdout","time":2136.30919003,"data":"-rw-r--r-- 1 root root  11M Dec  8 14:10 tokenizer.json\r\n"}
+,{"stream_name":"stdout","time":2136.309192265,"data":"-rw-r--r-- 1 root root 2.7M Dec  8 14:10 vocab.json\r\n"}
+,{"stream_name":"stdout","time":2176.388803663,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":2176.388835204,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":2176.388841092,"data":"grpcio-tools 1.85.1 requires protobuf\u003c8.0.0,\u003e=7.35.1, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388845977,"data":"a2a-sdk 1.3.1 requires protobuf\u003e=5.29.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388850799,"data":"onnx 1.23.2 requires protobuf\u003e=6.31.1, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388855211,"data":"google-cloud-texttospeech 2.38.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388859597,"data":"google-cloud-vision 3.16.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388863924,"data":"google-cloud-videointelligence 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388868331,"data":"grpc-google-iam-v1 0.14.6 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388872722,"data":"google-cloud-functions 1.25.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388877092,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388881465,"data":"google-cloud-bigquery-connection 1.23.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388892514,"data":"grpcio-status 1.84.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388895852,"data":"tensorflow 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388898716,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.38890164,"data":"grain 0.2.18 requires protobuf\u003e=5.28.3, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388904411,"data":"google-cloud-dataproc 5.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388907356,"data":"google-cloud-language 2.22.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388911432,"data":"wandb 0.28.1 requires protobuf!=5.28.0,!=5.29.0,\u003c8,\u003e=5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388914478,"data":"googleapis-common-protos 1.76.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388923896,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388926579,"data":"tensorboard 2.21.0 requires protobuf\u003c8.0.0,\u003e=6.31.1, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.38892893,"data":"google-cloud-firestore 2.34.1 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388931309,"data":"google-cloud-monitoring 2.32.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388933649,"data":"proto-plus 1.29.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388936056,"data":"google-cloud-datastore 2.27.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388938481,"data":"gradio 6.30.0 requires huggingface-hub\u003c3.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388940891,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388943276,"data":"google-cloud-storage-control 1.17.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388945744,"data":"google-cloud-translate 3.28.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388948096,"data":"google-cloud-spanner 3.71.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.38895043,"data":"diffusers 0.42.0 requires huggingface-hub\u003c3.0,\u003e=1.32.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":2176.388952856,"data":"google-cloud-resource-manager 1.19.0 requires protobuf\u003c8.0.0,\u003e=6.33.5, but you have protobuf 4.25.9 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":2180.085672874,"data":"\u001b[0mINFO:hf-to-gguf:Loading model: merged\r\n"}
+,{"stream_name":"stdout","time":2180.44201382,"data":"INFO:hf-to-gguf:Model architecture: Qwen2ForCausalLM\r\n"}
+,{"stream_name":"stdout","time":2180.442058472,"data":"INFO:hf-to-gguf:gguf: loading model weight map from 'model.safetensors.index.json'\r\n"}
+,{"stream_name":"stdout","time":2180.442066921,"data":"INFO:hf-to-gguf:gguf: indexing model part 'model-00001-of-00002.safetensors'\r\n"}
+,{"stream_name":"stdout","time":2180.442072063,"data":"INFO:hf-to-gguf:gguf: indexing model part 'model-00002-of-00002.safetensors'\r\n"}
+,{"stream_name":"stdout","time":2180.442076236,"data":"INFO:gguf.gguf_writer:gguf: This GGUF file is for Little Endian only\r\n"}
+,{"stream_name":"stdout","time":2180.442080139,"data":"INFO:hf-to-gguf:Exporting model...\r\n"}
+,{"stream_name":"stdout","time":2180.442083571,"data":"INFO:hf-to-gguf:token_embd.weight,         torch.float16 --\u003e F16, shape = {2048, 151936}\r\n"}
+,{"stream_name":"stdout","time":2180.442087752,"data":"INFO:hf-to-gguf:blk.0.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442091531,"data":"INFO:hf-to-gguf:blk.0.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442106363,"data":"INFO:hf-to-gguf:blk.0.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442110792,"data":"INFO:hf-to-gguf:blk.0.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442114732,"data":"INFO:hf-to-gguf:blk.0.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442118634,"data":"INFO:hf-to-gguf:blk.0.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442122541,"data":"INFO:hf-to-gguf:blk.0.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442126355,"data":"INFO:hf-to-gguf:blk.0.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.44213016,"data":"INFO:hf-to-gguf:blk.0.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442133988,"data":"INFO:hf-to-gguf:blk.0.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442137713,"data":"INFO:hf-to-gguf:blk.0.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.44214222,"data":"INFO:hf-to-gguf:blk.0.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442146082,"data":"INFO:hf-to-gguf:blk.1.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442149941,"data":"INFO:hf-to-gguf:blk.1.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442153665,"data":"INFO:hf-to-gguf:blk.1.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442157519,"data":"INFO:hf-to-gguf:blk.1.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442161547,"data":"INFO:hf-to-gguf:blk.1.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442165661,"data":"INFO:hf-to-gguf:blk.1.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442172102,"data":"INFO:hf-to-gguf:blk.1.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442176834,"data":"INFO:hf-to-gguf:blk.1.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442180662,"data":"INFO:hf-to-gguf:blk.1.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442184405,"data":"INFO:hf-to-gguf:blk.1.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442188294,"data":"INFO:hf-to-gguf:blk.1.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442191974,"data":"INFO:hf-to-gguf:blk.1.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442195681,"data":"INFO:hf-to-gguf:blk.10.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442199493,"data":"INFO:hf-to-gguf:blk.10.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442203261,"data":"INFO:hf-to-gguf:blk.10.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442206953,"data":"INFO:hf-to-gguf:blk.10.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.44221592,"data":"INFO:hf-to-gguf:blk.10.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442219727,"data":"INFO:hf-to-gguf:blk.10.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442223546,"data":"INFO:hf-to-gguf:blk.10.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442227296,"data":"INFO:hf-to-gguf:blk.10.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442231041,"data":"INFO:hf-to-gguf:blk.10.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442234952,"data":"INFO:hf-to-gguf:blk.10.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442238783,"data":"INFO:hf-to-gguf:blk.10.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442242407,"data":"INFO:hf-to-gguf:blk.10.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442246284,"data":"INFO:hf-to-gguf:blk.11.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442250065,"data":"INFO:hf-to-gguf:blk.11.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442253881,"data":"INFO:hf-to-gguf:blk.11.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442257924,"data":"INFO:hf-to-gguf:blk.11.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442261979,"data":"INFO:hf-to-gguf:blk.11.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.44226605,"data":"INFO:hf-to-gguf:blk.11.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442270951,"data":"INFO:hf-to-gguf:blk.11.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442275019,"data":"INFO:hf-to-gguf:blk.11.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442279019,"data":"INFO:hf-to-gguf:blk.11.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442283214,"data":"INFO:hf-to-gguf:blk.11.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442287186,"data":"INFO:hf-to-gguf:blk.11.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442290941,"data":"INFO:hf-to-gguf:blk.11.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442294653,"data":"INFO:hf-to-gguf:blk.12.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442298262,"data":"INFO:hf-to-gguf:blk.12.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442302097,"data":"INFO:hf-to-gguf:blk.12.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442305872,"data":"INFO:hf-to-gguf:blk.12.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442309616,"data":"INFO:hf-to-gguf:blk.12.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442317782,"data":"INFO:hf-to-gguf:blk.12.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442321955,"data":"INFO:hf-to-gguf:blk.12.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.44232597,"data":"INFO:hf-to-gguf:blk.12.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442347111,"data":"INFO:hf-to-gguf:blk.12.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442351327,"data":"INFO:hf-to-gguf:blk.12.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442355643,"data":"INFO:hf-to-gguf:blk.12.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442359738,"data":"INFO:hf-to-gguf:blk.12.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442363852,"data":"INFO:hf-to-gguf:blk.13.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442367863,"data":"INFO:hf-to-gguf:blk.13.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442372139,"data":"INFO:hf-to-gguf:blk.13.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442376344,"data":"INFO:hf-to-gguf:blk.13.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442380615,"data":"INFO:hf-to-gguf:blk.13.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442384795,"data":"INFO:hf-to-gguf:blk.13.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442390356,"data":"INFO:hf-to-gguf:blk.13.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442394599,"data":"INFO:hf-to-gguf:blk.13.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442398636,"data":"INFO:hf-to-gguf:blk.13.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442402831,"data":"INFO:hf-to-gguf:blk.13.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442406996,"data":"INFO:hf-to-gguf:blk.13.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442411108,"data":"INFO:hf-to-gguf:blk.13.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442415686,"data":"INFO:hf-to-gguf:blk.14.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442419935,"data":"INFO:hf-to-gguf:blk.14.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442424064,"data":"INFO:hf-to-gguf:blk.14.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.44242814,"data":"INFO:hf-to-gguf:blk.14.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442432386,"data":"INFO:hf-to-gguf:blk.14.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442436809,"data":"INFO:hf-to-gguf:blk.14.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442441213,"data":"INFO:hf-to-gguf:blk.14.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442450682,"data":"INFO:hf-to-gguf:blk.14.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442454981,"data":"INFO:hf-to-gguf:blk.14.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442459171,"data":"INFO:hf-to-gguf:blk.14.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442463232,"data":"INFO:hf-to-gguf:blk.14.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442467464,"data":"INFO:hf-to-gguf:blk.14.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442471544,"data":"INFO:hf-to-gguf:blk.15.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442475355,"data":"INFO:hf-to-gguf:blk.15.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442479131,"data":"INFO:hf-to-gguf:blk.15.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442482819,"data":"INFO:hf-to-gguf:blk.15.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.442486738,"data":"INFO:hf-to-gguf:blk.15.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.44249091,"data":"INFO:hf-to-gguf:blk.15.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.442496209,"data":"INFO:hf-to-gguf:blk.15.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.442500347,"data":"INFO:hf-to-gguf:blk.15.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.442504358,"data":"INFO:hf-to-gguf:blk.15.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494111223,"data":"INFO:hf-to-gguf:blk.15.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494135961,"data":"INFO:hf-to-gguf:blk.15.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494141283,"data":"INFO:hf-to-gguf:blk.15.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494145274,"data":"INFO:hf-to-gguf:blk.16.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494148984,"data":"INFO:hf-to-gguf:blk.16.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494153433,"data":"INFO:hf-to-gguf:blk.16.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494157495,"data":"INFO:hf-to-gguf:blk.16.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49416117,"data":"INFO:hf-to-gguf:blk.16.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494165223,"data":"INFO:hf-to-gguf:blk.16.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494169541,"data":"INFO:hf-to-gguf:blk.16.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494173802,"data":"INFO:hf-to-gguf:blk.16.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494189939,"data":"INFO:hf-to-gguf:blk.16.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494194938,"data":"INFO:hf-to-gguf:blk.16.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49419919,"data":"INFO:hf-to-gguf:blk.16.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494203538,"data":"INFO:hf-to-gguf:blk.16.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494208002,"data":"INFO:hf-to-gguf:blk.17.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494211678,"data":"INFO:hf-to-gguf:blk.17.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494215487,"data":"INFO:hf-to-gguf:blk.17.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49421917,"data":"INFO:hf-to-gguf:blk.17.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49422288,"data":"INFO:hf-to-gguf:blk.17.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494226588,"data":"INFO:hf-to-gguf:blk.17.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494230286,"data":"INFO:hf-to-gguf:blk.17.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.49423397,"data":"INFO:hf-to-gguf:blk.17.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494239025,"data":"INFO:hf-to-gguf:blk.17.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494242722,"data":"INFO:hf-to-gguf:blk.17.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494246399,"data":"INFO:hf-to-gguf:blk.17.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494250027,"data":"INFO:hf-to-gguf:blk.17.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494253715,"data":"INFO:hf-to-gguf:blk.18.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49425746,"data":"INFO:hf-to-gguf:blk.18.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494261167,"data":"INFO:hf-to-gguf:blk.18.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494264643,"data":"INFO:hf-to-gguf:blk.18.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49426821,"data":"INFO:hf-to-gguf:blk.18.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494292569,"data":"INFO:hf-to-gguf:blk.18.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494300914,"data":"INFO:hf-to-gguf:blk.18.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494305602,"data":"INFO:hf-to-gguf:blk.18.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494310322,"data":"INFO:hf-to-gguf:blk.18.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49431945,"data":"INFO:hf-to-gguf:blk.18.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494337031,"data":"INFO:hf-to-gguf:blk.18.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494340545,"data":"INFO:hf-to-gguf:blk.18.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494344669,"data":"INFO:hf-to-gguf:blk.19.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494348727,"data":"INFO:hf-to-gguf:blk.19.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494352517,"data":"INFO:hf-to-gguf:blk.19.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49435671,"data":"INFO:hf-to-gguf:blk.19.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494360695,"data":"INFO:hf-to-gguf:blk.19.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494364143,"data":"INFO:hf-to-gguf:blk.19.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494367707,"data":"INFO:hf-to-gguf:blk.19.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494371181,"data":"INFO:hf-to-gguf:blk.19.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494375165,"data":"INFO:hf-to-gguf:blk.19.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494380044,"data":"INFO:hf-to-gguf:blk.19.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494384382,"data":"INFO:hf-to-gguf:blk.19.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494388734,"data":"INFO:hf-to-gguf:blk.19.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494392874,"data":"INFO:hf-to-gguf:blk.2.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494396424,"data":"INFO:hf-to-gguf:blk.2.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494400014,"data":"INFO:hf-to-gguf:blk.2.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494403515,"data":"INFO:hf-to-gguf:blk.2.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494407004,"data":"INFO:hf-to-gguf:blk.2.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494410438,"data":"INFO:hf-to-gguf:blk.2.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494413917,"data":"INFO:hf-to-gguf:blk.2.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494417601,"data":"INFO:hf-to-gguf:blk.2.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49442113,"data":"INFO:hf-to-gguf:blk.2.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494424592,"data":"INFO:hf-to-gguf:blk.2.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494428109,"data":"INFO:hf-to-gguf:blk.2.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494434719,"data":"INFO:hf-to-gguf:blk.2.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494438246,"data":"INFO:hf-to-gguf:blk.20.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494441714,"data":"INFO:hf-to-gguf:blk.20.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494445165,"data":"INFO:hf-to-gguf:blk.20.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494448788,"data":"INFO:hf-to-gguf:blk.20.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494456049,"data":"INFO:hf-to-gguf:blk.20.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494459272,"data":"INFO:hf-to-gguf:blk.20.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.49447368,"data":"INFO:hf-to-gguf:blk.20.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494478609,"data":"INFO:hf-to-gguf:blk.20.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494483157,"data":"INFO:hf-to-gguf:blk.20.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494487499,"data":"INFO:hf-to-gguf:blk.20.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494491429,"data":"INFO:hf-to-gguf:blk.20.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494494868,"data":"INFO:hf-to-gguf:blk.20.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494498418,"data":"INFO:hf-to-gguf:blk.21.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494501895,"data":"INFO:hf-to-gguf:blk.21.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494505373,"data":"INFO:hf-to-gguf:blk.21.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49450886,"data":"INFO:hf-to-gguf:blk.21.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494512304,"data":"INFO:hf-to-gguf:blk.21.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494515735,"data":"INFO:hf-to-gguf:blk.21.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494519189,"data":"INFO:hf-to-gguf:blk.21.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494522634,"data":"INFO:hf-to-gguf:blk.21.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494526126,"data":"INFO:hf-to-gguf:blk.21.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494529564,"data":"INFO:hf-to-gguf:blk.21.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494533836,"data":"INFO:hf-to-gguf:blk.21.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494537244,"data":"INFO:hf-to-gguf:blk.21.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494544703,"data":"INFO:hf-to-gguf:blk.22.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494551904,"data":"INFO:hf-to-gguf:blk.22.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494555064,"data":"INFO:hf-to-gguf:blk.22.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494568634,"data":"INFO:hf-to-gguf:blk.22.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49457292,"data":"INFO:hf-to-gguf:blk.22.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494576853,"data":"INFO:hf-to-gguf:blk.22.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494580392,"data":"INFO:hf-to-gguf:blk.22.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.49458433,"data":"INFO:hf-to-gguf:blk.22.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494588867,"data":"INFO:hf-to-gguf:blk.22.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494592435,"data":"INFO:hf-to-gguf:blk.22.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494612517,"data":"INFO:hf-to-gguf:blk.22.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494619822,"data":"INFO:hf-to-gguf:blk.22.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494623342,"data":"INFO:hf-to-gguf:blk.23.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494626841,"data":"INFO:hf-to-gguf:blk.23.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494630375,"data":"INFO:hf-to-gguf:blk.23.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49463383,"data":"INFO:hf-to-gguf:blk.23.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494637363,"data":"INFO:hf-to-gguf:blk.23.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49464148,"data":"INFO:hf-to-gguf:blk.23.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.49464549,"data":"INFO:hf-to-gguf:blk.23.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494649408,"data":"INFO:hf-to-gguf:blk.23.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494653406,"data":"INFO:hf-to-gguf:blk.23.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494656889,"data":"INFO:hf-to-gguf:blk.23.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494660997,"data":"INFO:hf-to-gguf:blk.23.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494665354,"data":"INFO:hf-to-gguf:blk.23.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494669629,"data":"INFO:hf-to-gguf:blk.24.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494673827,"data":"INFO:hf-to-gguf:blk.24.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494681379,"data":"INFO:hf-to-gguf:blk.24.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494684847,"data":"INFO:hf-to-gguf:blk.24.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494688311,"data":"INFO:hf-to-gguf:blk.24.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494691772,"data":"INFO:hf-to-gguf:blk.24.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494695227,"data":"INFO:hf-to-gguf:blk.24.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494698648,"data":"INFO:hf-to-gguf:blk.24.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494702432,"data":"INFO:hf-to-gguf:blk.24.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494706002,"data":"INFO:hf-to-gguf:blk.24.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494709449,"data":"INFO:hf-to-gguf:blk.24.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494712915,"data":"INFO:hf-to-gguf:blk.24.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.49471635,"data":"INFO:hf-to-gguf:blk.25.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494719811,"data":"INFO:hf-to-gguf:blk.25.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494723272,"data":"INFO:hf-to-gguf:blk.25.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494726752,"data":"INFO:hf-to-gguf:blk.25.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494730039,"data":"INFO:hf-to-gguf:blk.25.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494737211,"data":"INFO:hf-to-gguf:blk.25.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494740323,"data":"INFO:hf-to-gguf:blk.25.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494754736,"data":"INFO:hf-to-gguf:blk.25.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494758805,"data":"INFO:hf-to-gguf:blk.25.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49476291,"data":"INFO:hf-to-gguf:blk.25.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494766858,"data":"INFO:hf-to-gguf:blk.25.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494770815,"data":"INFO:hf-to-gguf:blk.25.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.49477437,"data":"INFO:hf-to-gguf:blk.26.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494777802,"data":"INFO:hf-to-gguf:blk.26.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494781275,"data":"INFO:hf-to-gguf:blk.26.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494788382,"data":"INFO:hf-to-gguf:blk.26.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494791987,"data":"INFO:hf-to-gguf:blk.26.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494795424,"data":"INFO:hf-to-gguf:blk.26.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494798843,"data":"INFO:hf-to-gguf:blk.26.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494802339,"data":"INFO:hf-to-gguf:blk.26.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494806218,"data":"INFO:hf-to-gguf:blk.26.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49480974,"data":"INFO:hf-to-gguf:blk.26.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49481319,"data":"INFO:hf-to-gguf:blk.26.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494816647,"data":"INFO:hf-to-gguf:blk.26.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.4948201,"data":"INFO:hf-to-gguf:blk.27.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494823542,"data":"INFO:hf-to-gguf:blk.27.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49482703,"data":"INFO:hf-to-gguf:blk.27.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494834054,"data":"INFO:hf-to-gguf:blk.27.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494847038,"data":"INFO:hf-to-gguf:blk.27.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494851177,"data":"INFO:hf-to-gguf:blk.27.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494855134,"data":"INFO:hf-to-gguf:blk.27.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494859215,"data":"INFO:hf-to-gguf:blk.27.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494863064,"data":"INFO:hf-to-gguf:blk.27.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494867022,"data":"INFO:hf-to-gguf:blk.27.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49487053,"data":"INFO:hf-to-gguf:blk.27.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494874032,"data":"INFO:hf-to-gguf:blk.27.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494877484,"data":"INFO:hf-to-gguf:blk.28.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494880985,"data":"INFO:hf-to-gguf:blk.28.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494884471,"data":"INFO:hf-to-gguf:blk.28.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49488789,"data":"INFO:hf-to-gguf:blk.28.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494894735,"data":"INFO:hf-to-gguf:blk.28.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494898332,"data":"INFO:hf-to-gguf:blk.28.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494901702,"data":"INFO:hf-to-gguf:blk.28.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494906142,"data":"INFO:hf-to-gguf:blk.3.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494910547,"data":"INFO:hf-to-gguf:blk.3.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494914017,"data":"INFO:hf-to-gguf:blk.3.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494917461,"data":"INFO:hf-to-gguf:blk.3.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494921035,"data":"INFO:hf-to-gguf:blk.3.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494929011,"data":"INFO:hf-to-gguf:blk.3.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494931693,"data":"INFO:hf-to-gguf:blk.3.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494934013,"data":"INFO:hf-to-gguf:blk.3.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494936432,"data":"INFO:hf-to-gguf:blk.3.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494938715,"data":"INFO:hf-to-gguf:blk.3.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494941089,"data":"INFO:hf-to-gguf:blk.3.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494943478,"data":"INFO:hf-to-gguf:blk.3.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494945795,"data":"INFO:hf-to-gguf:blk.4.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494948171,"data":"INFO:hf-to-gguf:blk.4.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49495047,"data":"INFO:hf-to-gguf:blk.4.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494952765,"data":"INFO:hf-to-gguf:blk.4.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494955073,"data":"INFO:hf-to-gguf:blk.4.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494957387,"data":"INFO:hf-to-gguf:blk.4.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.4949597,"data":"INFO:hf-to-gguf:blk.4.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494961999,"data":"INFO:hf-to-gguf:blk.4.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494964307,"data":"INFO:hf-to-gguf:blk.4.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494966597,"data":"INFO:hf-to-gguf:blk.4.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494968955,"data":"INFO:hf-to-gguf:blk.4.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494973979,"data":"INFO:hf-to-gguf:blk.4.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494976445,"data":"INFO:hf-to-gguf:blk.5.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494978979,"data":"INFO:hf-to-gguf:blk.5.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494981319,"data":"INFO:hf-to-gguf:blk.5.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494983619,"data":"INFO:hf-to-gguf:blk.5.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.494985897,"data":"INFO:hf-to-gguf:blk.5.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494988183,"data":"INFO:hf-to-gguf:blk.5.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.494990567,"data":"INFO:hf-to-gguf:blk.5.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.494992887,"data":"INFO:hf-to-gguf:blk.5.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49499521,"data":"INFO:hf-to-gguf:blk.5.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.494997767,"data":"INFO:hf-to-gguf:blk.5.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495000075,"data":"INFO:hf-to-gguf:blk.5.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.495002445,"data":"INFO:hf-to-gguf:blk.5.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.495004749,"data":"INFO:hf-to-gguf:blk.6.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.49500714,"data":"INFO:hf-to-gguf:blk.6.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495009448,"data":"INFO:hf-to-gguf:blk.6.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.49501183,"data":"INFO:hf-to-gguf:blk.6.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.495014112,"data":"INFO:hf-to-gguf:blk.6.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495016475,"data":"INFO:hf-to-gguf:blk.6.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.495018757,"data":"INFO:hf-to-gguf:blk.6.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.495021076,"data":"INFO:hf-to-gguf:blk.6.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495023395,"data":"INFO:hf-to-gguf:blk.6.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495025689,"data":"INFO:hf-to-gguf:blk.6.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495027985,"data":"INFO:hf-to-gguf:blk.6.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.495030265,"data":"INFO:hf-to-gguf:blk.6.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.4950345,"data":"INFO:hf-to-gguf:blk.7.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.495037189,"data":"INFO:hf-to-gguf:blk.7.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.543960304,"data":"INFO:hf-to-gguf:blk.7.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.543981426,"data":"INFO:hf-to-gguf:blk.7.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.543986878,"data":"INFO:hf-to-gguf:blk.7.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.543991279,"data":"INFO:hf-to-gguf:blk.7.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.543995954,"data":"INFO:hf-to-gguf:blk.7.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544000169,"data":"INFO:hf-to-gguf:blk.7.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544004374,"data":"INFO:hf-to-gguf:blk.7.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54400803,"data":"INFO:hf-to-gguf:blk.7.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544011958,"data":"INFO:hf-to-gguf:blk.7.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544015698,"data":"INFO:hf-to-gguf:blk.7.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544019663,"data":"INFO:hf-to-gguf:blk.8.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544023796,"data":"INFO:hf-to-gguf:blk.8.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54403184,"data":"INFO:hf-to-gguf:blk.8.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544035719,"data":"INFO:hf-to-gguf:blk.8.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544038279,"data":"INFO:hf-to-gguf:blk.8.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544041091,"data":"INFO:hf-to-gguf:blk.8.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.54404363,"data":"INFO:hf-to-gguf:blk.8.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544046269,"data":"INFO:hf-to-gguf:blk.8.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544048735,"data":"INFO:hf-to-gguf:blk.8.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544051244,"data":"INFO:hf-to-gguf:blk.8.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544053664,"data":"INFO:hf-to-gguf:blk.8.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544056085,"data":"INFO:hf-to-gguf:blk.8.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544058564,"data":"INFO:hf-to-gguf:blk.9.attn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544061862,"data":"INFO:hf-to-gguf:blk.9.ffn_down.weight,     torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544076292,"data":"INFO:hf-to-gguf:blk.9.ffn_gate.weight,     torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544084336,"data":"INFO:hf-to-gguf:blk.9.ffn_up.weight,       torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544086862,"data":"INFO:hf-to-gguf:blk.9.ffn_norm.weight,     torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544089317,"data":"INFO:hf-to-gguf:blk.9.attn_k.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544091845,"data":"INFO:hf-to-gguf:blk.9.attn_k.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544094327,"data":"INFO:hf-to-gguf:blk.9.attn_output.weight,  torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544096846,"data":"INFO:hf-to-gguf:blk.9.attn_q.bias,         torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544099279,"data":"INFO:hf-to-gguf:blk.9.attn_q.weight,       torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544101723,"data":"INFO:hf-to-gguf:blk.9.attn_v.bias,         torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544104255,"data":"INFO:hf-to-gguf:blk.9.attn_v.weight,       torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.54410672,"data":"INFO:hf-to-gguf:blk.28.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54410919,"data":"INFO:hf-to-gguf:blk.28.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544111727,"data":"INFO:hf-to-gguf:blk.28.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544114172,"data":"INFO:hf-to-gguf:blk.28.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544116605,"data":"INFO:hf-to-gguf:blk.28.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544119062,"data":"INFO:hf-to-gguf:blk.29.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54412158,"data":"INFO:hf-to-gguf:blk.29.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544124126,"data":"INFO:hf-to-gguf:blk.29.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544126548,"data":"INFO:hf-to-gguf:blk.29.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544128977,"data":"INFO:hf-to-gguf:blk.29.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544131407,"data":"INFO:hf-to-gguf:blk.29.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544133836,"data":"INFO:hf-to-gguf:blk.29.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544136316,"data":"INFO:hf-to-gguf:blk.29.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544139032,"data":"INFO:hf-to-gguf:blk.29.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544141505,"data":"INFO:hf-to-gguf:blk.29.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544146294,"data":"INFO:hf-to-gguf:blk.29.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544148818,"data":"INFO:hf-to-gguf:blk.29.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.54415129,"data":"INFO:hf-to-gguf:blk.30.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544166783,"data":"INFO:hf-to-gguf:blk.30.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544169225,"data":"INFO:hf-to-gguf:blk.30.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544171486,"data":"INFO:hf-to-gguf:blk.30.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544173771,"data":"INFO:hf-to-gguf:blk.30.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544176064,"data":"INFO:hf-to-gguf:blk.30.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544178357,"data":"INFO:hf-to-gguf:blk.30.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544180657,"data":"INFO:hf-to-gguf:blk.30.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544182952,"data":"INFO:hf-to-gguf:blk.30.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544185208,"data":"INFO:hf-to-gguf:blk.30.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544187498,"data":"INFO:hf-to-gguf:blk.30.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544189775,"data":"INFO:hf-to-gguf:blk.30.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544192102,"data":"INFO:hf-to-gguf:blk.31.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544194426,"data":"INFO:hf-to-gguf:blk.31.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544196727,"data":"INFO:hf-to-gguf:blk.31.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544198989,"data":"INFO:hf-to-gguf:blk.31.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544201295,"data":"INFO:hf-to-gguf:blk.31.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544203579,"data":"INFO:hf-to-gguf:blk.31.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544205878,"data":"INFO:hf-to-gguf:blk.31.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544208152,"data":"INFO:hf-to-gguf:blk.31.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54421076,"data":"INFO:hf-to-gguf:blk.31.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544213042,"data":"INFO:hf-to-gguf:blk.31.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544215323,"data":"INFO:hf-to-gguf:blk.31.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544220167,"data":"INFO:hf-to-gguf:blk.31.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544239989,"data":"INFO:hf-to-gguf:blk.32.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544242649,"data":"INFO:hf-to-gguf:blk.32.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544245095,"data":"INFO:hf-to-gguf:blk.32.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544247617,"data":"INFO:hf-to-gguf:blk.32.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544250033,"data":"INFO:hf-to-gguf:blk.32.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544252465,"data":"INFO:hf-to-gguf:blk.32.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.54425492,"data":"INFO:hf-to-gguf:blk.32.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544257391,"data":"INFO:hf-to-gguf:blk.32.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544259847,"data":"INFO:hf-to-gguf:blk.32.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544262271,"data":"INFO:hf-to-gguf:blk.32.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544264704,"data":"INFO:hf-to-gguf:blk.32.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544267159,"data":"INFO:hf-to-gguf:blk.32.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.54426963,"data":"INFO:hf-to-gguf:blk.33.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544272048,"data":"INFO:hf-to-gguf:blk.33.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54427449,"data":"INFO:hf-to-gguf:blk.33.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544276923,"data":"INFO:hf-to-gguf:blk.33.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544279378,"data":"INFO:hf-to-gguf:blk.33.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544281829,"data":"INFO:hf-to-gguf:blk.33.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544284245,"data":"INFO:hf-to-gguf:blk.33.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544286695,"data":"INFO:hf-to-gguf:blk.33.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544289335,"data":"INFO:hf-to-gguf:blk.33.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544291807,"data":"INFO:hf-to-gguf:blk.33.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544294263,"data":"INFO:hf-to-gguf:blk.33.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544296716,"data":"INFO:hf-to-gguf:blk.33.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.54429921,"data":"INFO:hf-to-gguf:blk.34.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544304088,"data":"INFO:hf-to-gguf:blk.34.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544306637,"data":"INFO:hf-to-gguf:blk.34.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544309087,"data":"INFO:hf-to-gguf:blk.34.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544311557,"data":"INFO:hf-to-gguf:blk.34.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544314017,"data":"INFO:hf-to-gguf:blk.34.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544316438,"data":"INFO:hf-to-gguf:blk.34.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544318883,"data":"INFO:hf-to-gguf:blk.34.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544321326,"data":"INFO:hf-to-gguf:blk.34.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544323791,"data":"INFO:hf-to-gguf:blk.34.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544326384,"data":"INFO:hf-to-gguf:blk.34.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544328806,"data":"INFO:hf-to-gguf:blk.34.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544331328,"data":"INFO:hf-to-gguf:blk.35.attn_norm.weight,   torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544333749,"data":"INFO:hf-to-gguf:blk.35.ffn_down.weight,    torch.float16 --\u003e F16, shape = {11008, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544336281,"data":"INFO:hf-to-gguf:blk.35.ffn_gate.weight,    torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544338734,"data":"INFO:hf-to-gguf:blk.35.ffn_up.weight,      torch.float16 --\u003e F16, shape = {2048, 11008}\r\n"}
+,{"stream_name":"stdout","time":2180.544341169,"data":"INFO:hf-to-gguf:blk.35.ffn_norm.weight,    torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544343608,"data":"INFO:hf-to-gguf:blk.35.attn_k.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544346106,"data":"INFO:hf-to-gguf:blk.35.attn_k.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544348741,"data":"INFO:hf-to-gguf:blk.35.attn_output.weight, torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.54435152,"data":"INFO:hf-to-gguf:blk.35.attn_q.bias,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544354003,"data":"INFO:hf-to-gguf:blk.35.attn_q.weight,      torch.float16 --\u003e F16, shape = {2048, 2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544356513,"data":"INFO:hf-to-gguf:blk.35.attn_v.bias,        torch.float16 --\u003e F32, shape = {256}\r\n"}
+,{"stream_name":"stdout","time":2180.544358994,"data":"INFO:hf-to-gguf:blk.35.attn_v.weight,      torch.float16 --\u003e F16, shape = {2048, 256}\r\n"}
+,{"stream_name":"stdout","time":2180.544361447,"data":"INFO:hf-to-gguf:output_norm.weight,        torch.float16 --\u003e F32, shape = {2048}\r\n"}
+,{"stream_name":"stdout","time":2180.544363897,"data":"INFO:hf-to-gguf:Set meta model\r\n"}
+,{"stream_name":"stdout","time":2180.544368557,"data":"INFO:hf-to-gguf:Set model parameters\r\n"}
+,{"stream_name":"stdout","time":2180.544371015,"data":"INFO:hf-to-gguf:gguf: context length = 32768\r\n"}
+,{"stream_name":"stdout","time":2180.544373359,"data":"INFO:hf-to-gguf:gguf: embedding length = 2048\r\n"}
+,{"stream_name":"stdout","time":2180.544375687,"data":"INFO:hf-to-gguf:gguf: feed forward length = 11008\r\n"}
+,{"stream_name":"stdout","time":2180.544378027,"data":"INFO:hf-to-gguf:gguf: head count = 16\r\n"}
+,{"stream_name":"stdout","time":2180.544380373,"data":"INFO:hf-to-gguf:gguf: key-value head count = 2\r\n"}
+,{"stream_name":"stdout","time":2180.544382741,"data":"INFO:hf-to-gguf:gguf: rope theta = 1000000.0\r\n"}
+,{"stream_name":"stdout","time":2180.544385065,"data":"INFO:hf-to-gguf:gguf: rms norm epsilon = 9.999999974752427e-07\r\n"}
+,{"stream_name":"stdout","time":2180.544387449,"data":"INFO:hf-to-gguf:gguf: file type = 1\r\n"}
+,{"stream_name":"stdout","time":2180.544389793,"data":"INFO:hf-to-gguf:Set model quantization version\r\n"}
+,{"stream_name":"stdout","time":2180.544392168,"data":"INFO:hf-to-gguf:Set model tokenizer\r\n"}
+,{"stream_name":"stdout","time":2182.066636314,"data":"INFO:numexpr.utils:NumExpr defaulting to 4 threads.\r\n"}
+,{"stream_name":"stdout","time":2183.895634968,"data":"INFO:gguf.vocab:Adding 151387 merge(s).\r\n"}
+,{"stream_name":"stdout","time":2183.895664004,"data":"INFO:gguf.vocab:Setting special token type eos to 151645\r\n"}
+,{"stream_name":"stdout","time":2183.895668829,"data":"INFO:gguf.vocab:Setting special token type pad to 151643\r\n"}
+,{"stream_name":"stdout","time":2183.895672446,"data":"INFO:gguf.vocab:Setting add_bos_token to False\r\n"}
+,{"stream_name":"stdout","time":2183.895675854,"data":"INFO:gguf.vocab:Setting add_eos_token to False\r\n"}
+,{"stream_name":"stdout","time":2183.895679073,"data":"INFO:gguf.vocab:Setting chat_template to {%- if tools %}\r\n"}
+,{"stream_name":"stdout","time":2183.895682558,"data":"    {{- '\u003c|im_start|\u003esystem\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895692231,"data":"    {%- if messages[0]['role'] == 'system' %}\r\n"}
+,{"stream_name":"stdout","time":2183.895695986,"data":"        {{- messages[0]['content'] }}\r\n"}
+,{"stream_name":"stdout","time":2183.895698358,"data":"    {%- else %}\r\n"}
+,{"stream_name":"stdout","time":2183.895700648,"data":"        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895702959,"data":"    {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895705299,"data":"    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within \u003ctools\u003e\u003c/tools\u003e XML tags:\\n\u003ctools\u003e\" }}\r\n"}
+,{"stream_name":"stdout","time":2183.895708632,"data":"    {%- for tool in tools %}\r\n"}
+,{"stream_name":"stdout","time":2183.895710823,"data":"        {{- \"\\n\" }}\r\n"}
+,{"stream_name":"stdout","time":2183.895713203,"data":"        {{- tool | tojson }}\r\n"}
+,{"stream_name":"stdout","time":2183.895715418,"data":"    {%- endfor %}\r\n"}
+,{"stream_name":"stdout","time":2183.895717613,"data":"    {{- \"\\n\u003c/tools\u003e\\n\\nFor each function call, return a json object with function name and arguments within \u003ctool_call\u003e\u003c/tool_call\u003e XML tags:\\n\u003ctool_call\u003e\\n{\\\"name\\\": \u003cfunction-name\u003e, \\\"arguments\\\": \u003cargs-json-object\u003e}\\n\u003c/tool_call\u003e\u003c|im_end|\u003e\\n\" }}\r\n"}
+,{"stream_name":"stdout","time":2183.895721498,"data":"{%- else %}\r\n"}
+,{"stream_name":"stdout","time":2183.895723657,"data":"    {%- if messages[0]['role'] == 'system' %}\r\n"}
+,{"stream_name":"stdout","time":2183.895736144,"data":"        {{- '\u003c|im_start|\u003esystem\\n' + messages[0]['content'] + '\u003c|im_end|\u003e\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895738969,"data":"    {%- else %}\r\n"}
+,{"stream_name":"stdout","time":2183.895741186,"data":"        {{- '\u003c|im_start|\u003esystem\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.\u003c|im_end|\u003e\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895743698,"data":"    {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895745845,"data":"{%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895747973,"data":"{%- for message in messages %}\r\n"}
+,{"stream_name":"stdout","time":2183.895750204,"data":"    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\r\n"}
+,{"stream_name":"stdout","time":2183.89575289,"data":"        {{- '\u003c|im_start|\u003e' + message.role + '\\n' + message.content + '\u003c|im_end|\u003e' + '\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895755473,"data":"    {%- elif message.role == \"assistant\" %}\r\n"}
+,{"stream_name":"stdout","time":2183.895757834,"data":"        {{- '\u003c|im_start|\u003e' + message.role }}\r\n"}
+,{"stream_name":"stdout","time":2183.895760087,"data":"        {%- if message.content %}\r\n"}
+,{"stream_name":"stdout","time":2183.895762361,"data":"            {{- '\\n' + message.content }}\r\n"}
+,{"stream_name":"stdout","time":2183.895764602,"data":"        {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895766753,"data":"        {%- for tool_call in message.tool_calls %}\r\n"}
+,{"stream_name":"stdout","time":2183.895772606,"data":"            {%- if tool_call.function is defined %}\r\n"}
+,{"stream_name":"stdout","time":2183.895774888,"data":"                {%- set tool_call = tool_call.function %}\r\n"}
+,{"stream_name":"stdout","time":2183.895778409,"data":"            {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895780579,"data":"            {{- '\\n\u003ctool_call\u003e\\n{\"name\": \"' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895783043,"data":"            {{- tool_call.name }}\r\n"}
+,{"stream_name":"stdout","time":2183.895785291,"data":"            {{- '\", \"arguments\": ' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895787599,"data":"            {{- tool_call.arguments | tojson }}\r\n"}
+,{"stream_name":"stdout","time":2183.895789799,"data":"            {{- '}\\n\u003c/tool_call\u003e' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895792124,"data":"        {%- endfor %}\r\n"}
+,{"stream_name":"stdout","time":2183.895794354,"data":"        {{- '\u003c|im_end|\u003e\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895796598,"data":"    {%- elif message.role == \"tool\" %}\r\n"}
+,{"stream_name":"stdout","time":2183.89579901,"data":"        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\r\n"}
+,{"stream_name":"stdout","time":2183.895801372,"data":"            {{- '\u003c|im_start|\u003euser' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895803681,"data":"        {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895805811,"data":"        {{- '\\n\u003ctool_response\u003e\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895808214,"data":"        {{- message.content }}\r\n"}
+,{"stream_name":"stdout","time":2183.895810372,"data":"        {{- '\\n\u003c/tool_response\u003e' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895812654,"data":"        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\r\n"}
+,{"stream_name":"stdout","time":2183.895814969,"data":"            {{- '\u003c|im_end|\u003e\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895819623,"data":"        {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895821896,"data":"    {%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895824088,"data":"{%- endfor %}\r\n"}
+,{"stream_name":"stdout","time":2183.895826232,"data":"{%- if add_generation_prompt %}\r\n"}
+,{"stream_name":"stdout","time":2183.895828442,"data":"    {{- '\u003c|im_start|\u003eassistant\\n' }}\r\n"}
+,{"stream_name":"stdout","time":2183.895830739,"data":"{%- endif %}\r\n"}
+,{"stream_name":"stdout","time":2183.895832931,"data":"\r\n"}
+,{"stream_name":"stdout","time":2183.895835041,"data":"INFO:gguf.vocab:Setting normalizer_nfc to True\r\n"}
+,{"stream_name":"stdout","time":2183.895837284,"data":"INFO:gguf.vocab:Setting clean_spaces to False\r\n"}
+,{"stream_name":"stdout","time":2183.895839481,"data":"INFO:gguf.gguf_writer:Writing the following files:\r\n"}
+,{"stream_name":"stdout","time":2183.895841738,"data":"INFO:gguf.gguf_writer:dpo-f16.gguf: n_tensors = 434, total_size = 6.2G\r\n"}
+,{"stream_name":"stdout","time":2190.718584607,"data":"\rWriting:   0%|                                   | 0.00/6.17G [00:00\u003c?, ?byte/s]\rWriting:  10%|██▋                        | 622M/6.17G [00:00\u003c00:02, 2.00Gbyte/s]\rWriting:  14%|███▊                       | 867M/6.17G [00:00\u003c00:02, 1.98Gbyte/s]\rWriting:  17%|████▍                     | 1.07G/6.17G [00:00\u003c00:02, 1.97Gbyte/s]\rWriting:  21%|█████▍                    | 1.28G/6.17G [00:00\u003c00:02, 1.98Gbyte/s]\rWriting:  24%|██████▏                   | 1.48G/6.17G [00:00\u003c00:02, 1.92Gbyte/s]\rWriting:  27%|███████                   | 1.68G/6.17G [00:00\u003c00:02, 1.90Gbyte/s]\rWriting:  31%|████████                  | 1.90G/6.17G [00:00\u003c00:02, 1.89Gbyte/s]\rWriting:  34%|████████▊                 | 2.10G/6.17G [00:01\u003c00:02, 1.91Gbyte/s]\rWriting:  37%|█████████▋                | 2.30G/6.17G [00:01\u003c00:02, 1.93Gbyte/s]\rWriting:  41%|██████████▌               | 2.52G/6.17G [00:01\u003c00:01, 1.90Gbyte/s]\rWriting:  44%|███████████▍              | 2.72G/6.17G [00:01\u003c00:01, 1.80Gbyte/s]\rWriting:  47%|████████████▎             | 2.92G/6.17G [00:01\u003c00:01, 1.76Gbyte/s]\rWriting:  51%|█████████████▏            | 3.13G/6.17G [00:01\u003c00:01, 1.73Gbyte/s]\rWriting:  54%|██████████████            | 3.33G/6.17G [00:01\u003c00:01, 1.65Gbyte/s]\rWriting:  57%|██████████████▉           | 3.53G/6.17G [00:02\u003c00:01, 1.38Gbyte/s]\rWriting:  60%|███████████████▌          | 3.69G/6.17G [00:02\u003c00:01, 1.34Gbyte/s]\rWriting:  62%|████████████████▏         | 3.84G/6.17G [00:02\u003c00:01, 1.30Gbyte/s]\rWriting:  65%|████████████████▉         | 4.01G/6.17G [00:02\u003c00:01, 1.28Gbyte/s]\rWriting:  68%|█████████████████▌        | 4.17G/6.17G [00:02\u003c00:01, 1.27Gbyte/s]\rWriting:  70%|██████████████████▏       | 4.32G/6.17G [00:02\u003c00:01, 1.12Gbyte/s]\rWriting:  73%|███████████████████▌       | 4.48G/6.17G [00:02\u003c00:01, 979Mbyte/s]\rWriting:  74%|████████████████████       | 4.59G/6.17G [00:03\u003c00:01, 911Mbyte/s]\rWriting:  76%|████████████████████▌      | 4.69G/6.17G [00:03\u003c00:01, 904Mbyte/s]\rWriting:  78%|████████████████████▉      | 4.79G/6.17G [00:03\u003c00:01, 898Mbyte/s]\rWriting:  80%|█████████████████████▌     | 4.94G/6.17G [00:03\u003c00:01, 950Mbyte/s]\rWriting:  82%|██████████████████████     | 5.05G/6.17G [00:03\u003c00:01, 942Mbyte/s]\rWriting:  84%|██████████████████████▋    | 5.18G/6.17G [00:03\u003c00:01, 975Mbyte/s]\rWriting:  86%|██████████████████████▎   | 5.29G/6.17G [00:03\u003c00:00, 1.00Gbyte/s]\rWriting:  87%|███████████████████████▌   | 5.40G/6.17G [00:03\u003c00:00, 978Mbyte/s]\rWriting:  90%|████████████████████████▏  | 5.54G/6.17G [00:04\u003c00:00, 955Mbyte/s]\rWriting:  91%|████████████████████████▋  | 5.65G/6.17G [00:04\u003c00:00, 835Mbyte/s]\rWriting:  93%|█████████████████████████▏ | 5.75G/6.17G [00:05\u003c00:01, 250Mbyte/s]\rWriting:  96%|█████████████████████████▊ | 5.91G/6.17G [00:05\u003c00:00, 358Mbyte/s]\rWriting:  98%|██████████████████████████▌| 6.06G/6.17G [00:05\u003c00:00, 400Mbyte/s]\rWriting: 100%|██████████████████████████▉| 6.15G/6.17G [00:06\u003c00:00, 355Mbyte/s]\rWriting: 100%|███████████████████████████| 6.17G/6.17G [00:06\u003c00:00, 984Mbyte/s]\r\n"}
+,{"stream_name":"stdout","time":2190.718754007,"data":"INFO:hf-to-gguf:Model successfully exported to dpo-f16.gguf\r\n"}
+,{"stream_name":"stdout","time":2208.527034017,"data":"\u001b[0mCMAKE_BUILD_TYPE=Release\u001b[0m\r\n"}
+,{"stream_name":"stdout","time":2469.408377498,"data":"version: 1.1.1-dev (build 1, commit 882eca0)\r\n"}
+,{"stream_name":"stdout","time":2469.408414764,"data":"built with GNU 13.3.0 for Linux x86_64\r\n"}
+,{"stream_name":"stdout","time":2469.408421385,"data":"llama_quantize: quantizing 'dpo-f16.gguf' to 'dsa-tutor-dpo.Q4_K_M.gguf' as Q4_K_M\r\n"}
+,{"stream_name":"stdout","time":2469.455877417,"data":"llama_model_loader: loaded meta data with 26 key-value pairs and 434 tensors from dpo-f16.gguf (version GGUF V3 (latest))\r\n"}
+,{"stream_name":"stdout","time":2469.455905999,"data":"llama_model_loader: Dumping metadata keys/values. Note: KV overrides do not apply in this output.\r\n"}
+,{"stream_name":"stdout","time":2469.455909697,"data":"llama_model_loader: - kv   0:                       general.architecture str              = qwen2\r\n"}
+,{"stream_name":"stdout","time":2469.455913544,"data":"llama_model_loader: - kv   1:                               general.type str              = model\r\n"}
+,{"stream_name":"stdout","time":2469.455927319,"data":"llama_model_loader: - kv   2:                               general.name str              = Merged\r\n"}
+,{"stream_name":"stdout","time":2469.455932329,"data":"llama_model_loader: - kv   3:                         general.size_label str              = 3.1B\r\n"}
+,{"stream_name":"stdout","time":2469.455937501,"data":"llama_model_loader: - kv   4:                          qwen2.block_count u32              = 36\r\n"}
+,{"stream_name":"stdout","time":2469.455942552,"data":"llama_model_loader: - kv   5:                       qwen2.context_length u32              = 32768\r\n"}
+,{"stream_name":"stdout","time":2469.455946991,"data":"llama_model_loader: - kv   6:                     qwen2.embedding_length u32              = 2048\r\n"}
+,{"stream_name":"stdout","time":2469.455951254,"data":"llama_model_loader: - kv   7:                  qwen2.feed_forward_length u32              = 11008\r\n"}
+,{"stream_name":"stdout","time":2469.455955571,"data":"llama_model_loader: - kv   8:                 qwen2.attention.head_count u32              = 16\r\n"}
+,{"stream_name":"stdout","time":2469.455959757,"data":"llama_model_loader: - kv   9:              qwen2.attention.head_count_kv u32              = 2\r\n"}
+,{"stream_name":"stdout","time":2469.455979497,"data":"llama_model_loader: - kv  10:                       qwen2.rope.freq_base f32              = 1000000.000000\r\n"}
+,{"stream_name":"stdout","time":2469.455983861,"data":"llama_model_loader: - kv  11:     qwen2.attention.layer_norm_rms_epsilon f32              = 0.000001\r\n"}
+,{"stream_name":"stdout","time":2469.455987327,"data":"llama_model_loader: - kv  12:                          general.file_type u32              = 1\r\n"}
+,{"stream_name":"stdout","time":2469.455990747,"data":"llama_model_loader: - kv  13:               general.quantization_version u32              = 2\r\n"}
+,{"stream_name":"stdout","time":2469.455994205,"data":"llama_model_loader: - kv  14:                       tokenizer.ggml.model str              = gpt2\r\n"}
+,{"stream_name":"stdout","time":2469.455997687,"data":"llama_model_loader: - kv  15:                         tokenizer.ggml.pre str              = qwen2\r\n"}
+,{"stream_name":"stdout","time":2469.456001199,"data":"llama_model_loader: - kv  16:                      tokenizer.ggml.tokens arr[str,151936]  = [\"!\", \"\\\"\", \"#\", \"$\", \"%\", \"\u0026\", \"'\", ...\r\n"}
+,{"stream_name":"stdout","time":2469.456013456,"data":"llama_model_loader: - kv  17:                  tokenizer.ggml.token_type arr[i32,151936]  = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, ...\r\n"}
+,{"stream_name":"stdout","time":2469.456016328,"data":"llama_model_loader: - kv  18:                      tokenizer.ggml.merges arr[str,151387]  = [\"Ġ Ġ\", \"ĠĠ ĠĠ\", \"i n\", \"Ġ t\",...\r\n"}
+,{"stream_name":"stdout","time":2469.456019731,"data":"llama_model_loader: - kv  19:                tokenizer.ggml.eos_token_id u32              = 151645\r\n"}
+,{"stream_name":"stdout","time":2469.456022147,"data":"llama_model_loader: - kv  20:            tokenizer.ggml.padding_token_id u32              = 151643\r\n"}
+,{"stream_name":"stdout","time":2469.456024724,"data":"llama_model_loader: - kv  21:               tokenizer.ggml.add_bos_token bool             = false\r\n"}
+,{"stream_name":"stdout","time":2469.456026997,"data":"llama_model_loader: - kv  22:               tokenizer.ggml.add_eos_token bool             = false\r\n"}
+,{"stream_name":"stdout","time":2469.456029304,"data":"llama_model_loader: - kv  23:                    tokenizer.chat_template str              = {%- if tools %}\\n    {{- '\u003c|im_start|\u003e...\r\n"}
+,{"stream_name":"stdout","time":2469.456031828,"data":"llama_model_loader: - kv  24:              tokenizer.ggml.normalizer.nfc bool             = true\r\n"}
+,{"stream_name":"stdout","time":2469.456034185,"data":"llama_model_loader: - kv  25:                tokenizer.ggml.clean_spaces bool             = false\r\n"}
+,{"stream_name":"stdout","time":2469.456036506,"data":"llama_model_loader: - type  f32:  181 tensors\r\n"}
+,{"stream_name":"stdout","time":2469.456038773,"data":"llama_model_loader: - type  f16:  253 tensors\r\n"}
+,{"stream_name":"stdout","time":2469.456041132,"data":"\r\n"}
+,{"stream_name":"stdout","time":2469.608169948,"data":"[   1/ 434] output_norm.weight                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2477.499011374,"data":"[   2/ 434] token_embd.weight                    - [  2048, 151936,      1,      1], type =    f16, converting to    q6_K size = 593.50 MiB -\u003e 243.43 MiB\r\n"}
+,{"stream_name":"stdout","time":2477.552920195,"data":"[   3/ 434] blk.0.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2477.552945873,"data":"[   4/ 434] blk.0.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2477.552969962,"data":"[   5/ 434] blk.0.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2477.753446069,"data":"[   6/ 434] blk.0.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2477.753468629,"data":"[   7/ 434] blk.0.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2478.009111175,"data":"[   8/ 434] blk.0.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2478.009134776,"data":"[   9/ 434] blk.0.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2478.009139262,"data":"[  10/ 434] blk.0.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2478.518985315,"data":"[  11/ 434] blk.0.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2479.642371407,"data":"[  12/ 434] blk.0.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2479.642400724,"data":"[  13/ 434] blk.0.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2480.871086105,"data":"[  14/ 434] blk.0.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2480.871122585,"data":"[  15/ 434] blk.1.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2480.871140276,"data":"[  16/ 434] blk.1.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2480.871168767,"data":"[  17/ 434] blk.1.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2481.130685332,"data":"[  18/ 434] blk.1.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2481.130719158,"data":"[  19/ 434] blk.1.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2481.335366375,"data":"[  20/ 434] blk.1.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2481.335391543,"data":"[  21/ 434] blk.1.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2481.386355951,"data":"[  22/ 434] blk.1.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2481.848694771,"data":"[  23/ 434] blk.1.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2483.066903471,"data":"[  24/ 434] blk.1.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2483.066936681,"data":"[  25/ 434] blk.1.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.185228057,"data":"[  26/ 434] blk.1.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.185270226,"data":"[  27/ 434] blk.2.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.235486434,"data":"[  28/ 434] blk.2.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.235510751,"data":"[  29/ 434] blk.2.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.44370772,"data":"[  30/ 434] blk.2.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.443746727,"data":"[  31/ 434] blk.2.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.6989554,"data":"[  32/ 434] blk.2.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.698980316,"data":"[  33/ 434] blk.2.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2484.698984726,"data":"[  34/ 434] blk.2.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2485.155050848,"data":"[  35/ 434] blk.2.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2486.37904254,"data":"[  36/ 434] blk.2.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2486.379070914,"data":"[  37/ 434] blk.2.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2487.50045797,"data":"[  38/ 434] blk.2.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2487.500486838,"data":"[  39/ 434] blk.3.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2487.553780482,"data":"[  40/ 434] blk.3.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2487.553803679,"data":"[  41/ 434] blk.3.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2487.760165946,"data":"[  42/ 434] blk.3.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2487.760189696,"data":"[  43/ 434] blk.3.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2488.014081939,"data":"[  44/ 434] blk.3.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2488.014108747,"data":"[  45/ 434] blk.3.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2488.014114551,"data":"[  46/ 434] blk.3.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2488.530952296,"data":"[  47/ 434] blk.3.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2489.701561841,"data":"[  48/ 434] blk.3.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2489.701611747,"data":"[  49/ 434] blk.3.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2490.870787862,"data":"[  50/ 434] blk.3.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2490.870817398,"data":"[  51/ 434] blk.4.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2490.926835229,"data":"[  52/ 434] blk.4.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2490.926872851,"data":"[  53/ 434] blk.4.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2491.190108523,"data":"[  54/ 434] blk.4.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2491.190138447,"data":"[  55/ 434] blk.4.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2491.392867105,"data":"[  56/ 434] blk.4.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2491.392892075,"data":"[  57/ 434] blk.4.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2491.444647061,"data":"[  58/ 434] blk.4.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2492.61696969,"data":"[  59/ 434] blk.4.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2493.787846627,"data":"[  60/ 434] blk.4.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2493.787873876,"data":"[  61/ 434] blk.4.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2494.962560962,"data":"[  62/ 434] blk.4.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2494.962610377,"data":"[  63/ 434] blk.5.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2494.962617659,"data":"[  64/ 434] blk.5.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2494.962621719,"data":"[  65/ 434] blk.5.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2495.221914479,"data":"[  66/ 434] blk.5.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2495.221946041,"data":"[  67/ 434] blk.5.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2495.424528943,"data":"[  68/ 434] blk.5.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2495.424554426,"data":"[  69/ 434] blk.5.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2495.424559687,"data":"[  70/ 434] blk.5.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2496.645914193,"data":"[  71/ 434] blk.5.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2497.769673232,"data":"[  72/ 434] blk.5.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2497.769700289,"data":"[  73/ 434] blk.5.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2498.9364761,"data":"[  74/ 434] blk.5.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2498.936505255,"data":"[  75/ 434] blk.6.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2498.987436617,"data":"[  76/ 434] blk.6.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2498.987456131,"data":"[  77/ 434] blk.6.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2499.194801939,"data":"[  78/ 434] blk.6.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2499.194823498,"data":"[  79/ 434] blk.6.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2499.467645646,"data":"[  80/ 434] blk.6.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2499.467668253,"data":"[  81/ 434] blk.6.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2499.467672837,"data":"[  82/ 434] blk.6.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2499.957640253,"data":"[  83/ 434] blk.6.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2501.180839156,"data":"[  84/ 434] blk.6.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2501.180869788,"data":"[  85/ 434] blk.6.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.352435207,"data":"[  86/ 434] blk.6.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.352467171,"data":"[  87/ 434] blk.7.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.35249656,"data":"[  88/ 434] blk.7.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.352502109,"data":"[  89/ 434] blk.7.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.611166185,"data":"[  90/ 434] blk.7.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.61120686,"data":"[  91/ 434] blk.7.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.867971053,"data":"[  92/ 434] blk.7.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.867998915,"data":"[  93/ 434] blk.7.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2502.91970149,"data":"[  94/ 434] blk.7.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2504.037250681,"data":"[  95/ 434] blk.7.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2505.319101495,"data":"[  96/ 434] blk.7.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2505.319133207,"data":"[  97/ 434] blk.7.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2506.541306794,"data":"[  98/ 434] blk.7.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2506.541464081,"data":"[  99/ 434] blk.8.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2506.593127798,"data":"[ 100/ 434] blk.8.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2506.593150381,"data":"[ 101/ 434] blk.8.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2506.796685061,"data":"[ 102/ 434] blk.8.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2506.79670698,"data":"[ 103/ 434] blk.8.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2507.050528913,"data":"[ 104/ 434] blk.8.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2507.050551656,"data":"[ 105/ 434] blk.8.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2507.050556377,"data":"[ 106/ 434] blk.8.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2508.219064873,"data":"[ 107/ 434] blk.8.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2509.390188013,"data":"[ 108/ 434] blk.8.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2509.390213676,"data":"[ 109/ 434] blk.8.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2510.557978384,"data":"[ 110/ 434] blk.8.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2510.558003732,"data":"[ 111/ 434] blk.9.attn_k.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2510.619719127,"data":"[ 112/ 434] blk.9.attn_k.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2510.619745284,"data":"[ 113/ 434] blk.9.attn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2510.815787456,"data":"[ 114/ 434] blk.9.attn_output.weight             - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2510.815810817,"data":"[ 115/ 434] blk.9.attn_q.bias                    - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2511.069414612,"data":"[ 116/ 434] blk.9.attn_q.weight                  - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2511.069441716,"data":"[ 117/ 434] blk.9.attn_v.bias                    - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2511.069446813,"data":"[ 118/ 434] blk.9.attn_v.weight                  - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2511.578144742,"data":"[ 119/ 434] blk.9.ffn_down.weight                - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2512.804980605,"data":"[ 120/ 434] blk.9.ffn_gate.weight                - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2512.805019845,"data":"[ 121/ 434] blk.9.ffn_norm.weight                - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2513.974371476,"data":"[ 122/ 434] blk.9.ffn_up.weight                  - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2513.974400775,"data":"[ 123/ 434] blk.10.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2513.974424254,"data":"[ 124/ 434] blk.10.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2513.974428938,"data":"[ 125/ 434] blk.10.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2514.231913078,"data":"[ 126/ 434] blk.10.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2514.231940553,"data":"[ 127/ 434] blk.10.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2514.436930182,"data":"[ 128/ 434] blk.10.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2514.43695797,"data":"[ 129/ 434] blk.10.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2514.488838403,"data":"[ 130/ 434] blk.10.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2515.656102694,"data":"[ 131/ 434] blk.10.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2516.883068752,"data":"[ 132/ 434] blk.10.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2516.883104932,"data":"[ 133/ 434] blk.10.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2517.997065123,"data":"[ 134/ 434] blk.10.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2517.997191135,"data":"[ 135/ 434] blk.11.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.046824841,"data":"[ 136/ 434] blk.11.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.046848792,"data":"[ 137/ 434] blk.11.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.253318364,"data":"[ 138/ 434] blk.11.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.253357737,"data":"[ 139/ 434] blk.11.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.511689063,"data":"[ 140/ 434] blk.11.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.511748491,"data":"[ 141/ 434] blk.11.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2518.511754034,"data":"[ 142/ 434] blk.11.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2519.68290812,"data":"[ 143/ 434] blk.11.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2520.903521983,"data":"[ 144/ 434] blk.11.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2520.903574579,"data":"[ 145/ 434] blk.11.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.070428652,"data":"[ 146/ 434] blk.11.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.070458182,"data":"[ 147/ 434] blk.12.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.122665108,"data":"[ 148/ 434] blk.12.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.122685689,"data":"[ 149/ 434] blk.12.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.326194507,"data":"[ 150/ 434] blk.12.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.32622523,"data":"[ 151/ 434] blk.12.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.584955838,"data":"[ 152/ 434] blk.12.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.584987581,"data":"[ 153/ 434] blk.12.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2522.584993413,"data":"[ 154/ 434] blk.12.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2523.042722137,"data":"[ 155/ 434] blk.12.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2524.269644744,"data":"[ 156/ 434] blk.12.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2524.269692046,"data":"[ 157/ 434] blk.12.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.434580617,"data":"[ 158/ 434] blk.12.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.434628131,"data":"[ 159/ 434] blk.13.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.486942178,"data":"[ 160/ 434] blk.13.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.486967897,"data":"[ 161/ 434] blk.13.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.689977149,"data":"[ 162/ 434] blk.13.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.690003186,"data":"[ 163/ 434] blk.13.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.943177532,"data":"[ 164/ 434] blk.13.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.943204725,"data":"[ 165/ 434] blk.13.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2525.943209929,"data":"[ 166/ 434] blk.13.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2527.160310167,"data":"[ 167/ 434] blk.13.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2528.331996666,"data":"[ 168/ 434] blk.13.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2528.332023709,"data":"[ 169/ 434] blk.13.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.447935249,"data":"[ 170/ 434] blk.13.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.448033117,"data":"[ 171/ 434] blk.14.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.711153019,"data":"[ 172/ 434] blk.14.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.711186339,"data":"[ 173/ 434] blk.14.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.755360767,"data":"[ 174/ 434] blk.14.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.755385685,"data":"[ 175/ 434] blk.14.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.960576309,"data":"[ 176/ 434] blk.14.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2529.960623294,"data":"[ 177/ 434] blk.14.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2530.015208236,"data":"[ 178/ 434] blk.14.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2531.240089311,"data":"[ 179/ 434] blk.14.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2532.410066347,"data":"[ 180/ 434] blk.14.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2532.410102994,"data":"[ 181/ 434] blk.14.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2533.52754328,"data":"[ 182/ 434] blk.14.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2533.582789431,"data":"[ 183/ 434] blk.15.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2533.582815648,"data":"[ 184/ 434] blk.15.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2533.58282254,"data":"[ 185/ 434] blk.15.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2533.783441239,"data":"[ 186/ 434] blk.15.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2533.783468206,"data":"[ 187/ 434] blk.15.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2534.042212814,"data":"[ 188/ 434] blk.15.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2534.042240228,"data":"[ 189/ 434] blk.15.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2534.10266422,"data":"[ 190/ 434] blk.15.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2534.553984405,"data":"[ 191/ 434] blk.15.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2535.725946217,"data":"[ 192/ 434] blk.15.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2535.725978522,"data":"[ 193/ 434] blk.15.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2536.905993347,"data":"[ 194/ 434] blk.15.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2536.906025834,"data":"[ 195/ 434] blk.16.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2536.906053936,"data":"[ 196/ 434] blk.16.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2536.906059819,"data":"[ 197/ 434] blk.16.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2537.160282433,"data":"[ 198/ 434] blk.16.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2537.160318232,"data":"[ 199/ 434] blk.16.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2537.362901013,"data":"[ 200/ 434] blk.16.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2537.362926676,"data":"[ 201/ 434] blk.16.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2537.36293155,"data":"[ 202/ 434] blk.16.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2538.539330358,"data":"[ 203/ 434] blk.16.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2539.711707023,"data":"[ 204/ 434] blk.16.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2539.71173325,"data":"[ 205/ 434] blk.16.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2540.984346429,"data":"[ 206/ 434] blk.16.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2540.984371999,"data":"[ 207/ 434] blk.17.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.03685824,"data":"[ 208/ 434] blk.17.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.03688333,"data":"[ 209/ 434] blk.17.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.24213914,"data":"[ 210/ 434] blk.17.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.242163653,"data":"[ 211/ 434] blk.17.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.444607497,"data":"[ 212/ 434] blk.17.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.444634382,"data":"[ 213/ 434] blk.17.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2541.496525751,"data":"[ 214/ 434] blk.17.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2542.665996736,"data":"[ 215/ 434] blk.17.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2543.784382099,"data":"[ 216/ 434] blk.17.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2543.78440874,"data":"[ 217/ 434] blk.17.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2544.953066949,"data":"[ 218/ 434] blk.17.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2544.953096884,"data":"[ 219/ 434] blk.18.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.004436191,"data":"[ 220/ 434] blk.18.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.004456819,"data":"[ 221/ 434] blk.18.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.207189807,"data":"[ 222/ 434] blk.18.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.207212145,"data":"[ 223/ 434] blk.18.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.408870982,"data":"[ 224/ 434] blk.18.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.408895693,"data":"[ 225/ 434] blk.18.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.408900283,"data":"[ 226/ 434] blk.18.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2545.921670316,"data":"[ 227/ 434] blk.18.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2547.088088731,"data":"[ 228/ 434] blk.18.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2547.08812185,"data":"[ 229/ 434] blk.18.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.254379443,"data":"[ 230/ 434] blk.18.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.254409211,"data":"[ 231/ 434] blk.19.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.254413704,"data":"[ 232/ 434] blk.19.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.254439759,"data":"[ 233/ 434] blk.19.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.511947886,"data":"[ 234/ 434] blk.19.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.511976706,"data":"[ 235/ 434] blk.19.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.717389005,"data":"[ 236/ 434] blk.19.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.717416031,"data":"[ 237/ 434] blk.19.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2548.717431555,"data":"[ 238/ 434] blk.19.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2549.883715452,"data":"[ 239/ 434] blk.19.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2551.10591742,"data":"[ 240/ 434] blk.19.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2551.105939741,"data":"[ 241/ 434] blk.19.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.281925238,"data":"[ 242/ 434] blk.19.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.281956998,"data":"[ 243/ 434] blk.20.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.330514357,"data":"[ 244/ 434] blk.20.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.330534511,"data":"[ 245/ 434] blk.20.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.537695636,"data":"[ 246/ 434] blk.20.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.537719589,"data":"[ 247/ 434] blk.20.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.742385557,"data":"[ 248/ 434] blk.20.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.742406156,"data":"[ 249/ 434] blk.20.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2552.793862398,"data":"[ 250/ 434] blk.20.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2553.924271583,"data":"[ 251/ 434] blk.20.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2555.04580552,"data":"[ 252/ 434] blk.20.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2555.045837215,"data":"[ 253/ 434] blk.20.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.216936601,"data":"[ 254/ 434] blk.20.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.21696326,"data":"[ 255/ 434] blk.21.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.267566203,"data":"[ 256/ 434] blk.21.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.267616449,"data":"[ 257/ 434] blk.21.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.479128053,"data":"[ 258/ 434] blk.21.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.479156386,"data":"[ 259/ 434] blk.21.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.681372472,"data":"[ 260/ 434] blk.21.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.681396599,"data":"[ 261/ 434] blk.21.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2556.681401684,"data":"[ 262/ 434] blk.21.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2557.196269243,"data":"[ 263/ 434] blk.21.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2558.369123066,"data":"[ 264/ 434] blk.21.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2558.369150289,"data":"[ 265/ 434] blk.21.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2559.54021618,"data":"[ 266/ 434] blk.21.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2559.540242835,"data":"[ 267/ 434] blk.22.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2559.540247645,"data":"[ 268/ 434] blk.22.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2559.540252244,"data":"[ 269/ 434] blk.22.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2559.831405796,"data":"[ 270/ 434] blk.22.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2559.831438973,"data":"[ 271/ 434] blk.22.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2560.003819207,"data":"[ 272/ 434] blk.22.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2560.003861021,"data":"[ 273/ 434] blk.22.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2560.057487089,"data":"[ 274/ 434] blk.22.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2561.277029341,"data":"[ 275/ 434] blk.22.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2562.448892339,"data":"[ 276/ 434] blk.22.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2562.449625805,"data":"[ 277/ 434] blk.22.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2563.616744186,"data":"[ 278/ 434] blk.22.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2563.616775778,"data":"[ 279/ 434] blk.23.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2563.616781534,"data":"[ 280/ 434] blk.23.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2563.616786806,"data":"[ 281/ 434] blk.23.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2563.818688739,"data":"[ 282/ 434] blk.23.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2563.818831944,"data":"[ 283/ 434] blk.23.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2564.073908075,"data":"[ 284/ 434] blk.23.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2564.073961122,"data":"[ 285/ 434] blk.23.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2564.073967264,"data":"[ 286/ 434] blk.23.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2565.298892539,"data":"[ 287/ 434] blk.23.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2566.473374489,"data":"[ 288/ 434] blk.23.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2566.473408875,"data":"[ 289/ 434] blk.23.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2567.641542872,"data":"[ 290/ 434] blk.23.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2567.641618535,"data":"[ 291/ 434] blk.24.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2567.641627252,"data":"[ 292/ 434] blk.24.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2567.641632406,"data":"[ 293/ 434] blk.24.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2567.895478251,"data":"[ 294/ 434] blk.24.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2567.895530686,"data":"[ 295/ 434] blk.24.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2568.151669515,"data":"[ 296/ 434] blk.24.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2568.151729429,"data":"[ 297/ 434] blk.24.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2568.151734589,"data":"[ 298/ 434] blk.24.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2568.660368435,"data":"[ 299/ 434] blk.24.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2569.833683038,"data":"[ 300/ 434] blk.24.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2569.833711357,"data":"[ 301/ 434] blk.24.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.056063664,"data":"[ 302/ 434] blk.24.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.056084379,"data":"[ 303/ 434] blk.25.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.056088893,"data":"[ 304/ 434] blk.25.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.056093147,"data":"[ 305/ 434] blk.25.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.31294293,"data":"[ 306/ 434] blk.25.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.312970161,"data":"[ 307/ 434] blk.25.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.516262232,"data":"[ 308/ 434] blk.25.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.516290997,"data":"[ 309/ 434] blk.25.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2571.516295689,"data":"[ 310/ 434] blk.25.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2572.740279197,"data":"[ 311/ 434] blk.25.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2573.909946337,"data":"[ 312/ 434] blk.25.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2573.910000137,"data":"[ 313/ 434] blk.25.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.079668033,"data":"[ 314/ 434] blk.25.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.079727338,"data":"[ 315/ 434] blk.26.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.07973238,"data":"[ 316/ 434] blk.26.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.07973628,"data":"[ 317/ 434] blk.26.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.334914158,"data":"[ 318/ 434] blk.26.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.334950578,"data":"[ 319/ 434] blk.26.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.540119874,"data":"[ 320/ 434] blk.26.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.540144951,"data":"[ 321/ 434] blk.26.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2575.594961253,"data":"[ 322/ 434] blk.26.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2576.759029968,"data":"[ 323/ 434] blk.26.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2577.881834654,"data":"[ 324/ 434] blk.26.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2577.881868724,"data":"[ 325/ 434] blk.26.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.055020607,"data":"[ 326/ 434] blk.26.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.055049505,"data":"[ 327/ 434] blk.27.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.108094939,"data":"[ 328/ 434] blk.27.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.108117309,"data":"[ 329/ 434] blk.27.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.312714791,"data":"[ 330/ 434] blk.27.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.312740816,"data":"[ 331/ 434] blk.27.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.518571781,"data":"[ 332/ 434] blk.27.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.518596275,"data":"[ 333/ 434] blk.27.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2579.571887225,"data":"[ 334/ 434] blk.27.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2580.02973381,"data":"[ 335/ 434] blk.27.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2581.255011455,"data":"[ 336/ 434] blk.27.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2581.256614429,"data":"[ 337/ 434] blk.27.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.422536012,"data":"[ 338/ 434] blk.27.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.42256395,"data":"[ 339/ 434] blk.28.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.422568984,"data":"[ 340/ 434] blk.28.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.422573015,"data":"[ 341/ 434] blk.28.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.684963059,"data":"[ 342/ 434] blk.28.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.684994394,"data":"[ 343/ 434] blk.28.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.885645408,"data":"[ 344/ 434] blk.28.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.885673897,"data":"[ 345/ 434] blk.28.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2582.939694745,"data":"[ 346/ 434] blk.28.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2584.106873115,"data":"[ 347/ 434] blk.28.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2585.225046207,"data":"[ 348/ 434] blk.28.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2585.225077711,"data":"[ 349/ 434] blk.28.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.444992614,"data":"[ 350/ 434] blk.28.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.44502799,"data":"[ 351/ 434] blk.29.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.445033141,"data":"[ 352/ 434] blk.29.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.445037902,"data":"[ 353/ 434] blk.29.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.700091262,"data":"[ 354/ 434] blk.29.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.700119747,"data":"[ 355/ 434] blk.29.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.901243446,"data":"[ 356/ 434] blk.29.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.90126959,"data":"[ 357/ 434] blk.29.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2586.90127407,"data":"[ 358/ 434] blk.29.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2588.076335349,"data":"[ 359/ 434] blk.29.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2589.24828471,"data":"[ 360/ 434] blk.29.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2589.248309773,"data":"[ 361/ 434] blk.29.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.447367184,"data":"[ 362/ 434] blk.29.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.447403436,"data":"[ 363/ 434] blk.30.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.470487898,"data":"[ 364/ 434] blk.30.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.470509128,"data":"[ 365/ 434] blk.30.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.677323087,"data":"[ 366/ 434] blk.30.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.677345384,"data":"[ 367/ 434] blk.30.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.935233291,"data":"[ 368/ 434] blk.30.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.935255296,"data":"[ 369/ 434] blk.30.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2590.935259794,"data":"[ 370/ 434] blk.30.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2591.442271216,"data":"[ 371/ 434] blk.30.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2592.616768658,"data":"[ 372/ 434] blk.30.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2592.616822615,"data":"[ 373/ 434] blk.30.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2593.790082669,"data":"[ 374/ 434] blk.30.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2593.790114009,"data":"[ 375/ 434] blk.31.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2593.790119146,"data":"[ 376/ 434] blk.31.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2593.790123183,"data":"[ 377/ 434] blk.31.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2593.994663986,"data":"[ 378/ 434] blk.31.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2593.994690936,"data":"[ 379/ 434] blk.31.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2594.252260379,"data":"[ 380/ 434] blk.31.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2594.252289102,"data":"[ 381/ 434] blk.31.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2594.25229453,"data":"[ 382/ 434] blk.31.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2594.760009291,"data":"[ 383/ 434] blk.31.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2595.877355798,"data":"[ 384/ 434] blk.31.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2595.877386061,"data":"[ 385/ 434] blk.31.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.101022675,"data":"[ 386/ 434] blk.31.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.101077491,"data":"[ 387/ 434] blk.32.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.153701823,"data":"[ 388/ 434] blk.32.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.153725243,"data":"[ 389/ 434] blk.32.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.360812198,"data":"[ 390/ 434] blk.32.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.360838036,"data":"[ 391/ 434] blk.32.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.561240812,"data":"[ 392/ 434] blk.32.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.56129038,"data":"[ 393/ 434] blk.32.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2597.561295919,"data":"[ 394/ 434] blk.32.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2598.074090446,"data":"[ 395/ 434] blk.32.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2599.241097818,"data":"[ 396/ 434] blk.32.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2599.241126993,"data":"[ 397/ 434] blk.32.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.409038128,"data":"[ 398/ 434] blk.32.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.40906591,"data":"[ 399/ 434] blk.33.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.409071092,"data":"[ 400/ 434] blk.33.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.409075835,"data":"[ 401/ 434] blk.33.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.667640934,"data":"[ 402/ 434] blk.33.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.667665573,"data":"[ 403/ 434] blk.33.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.866815278,"data":"[ 404/ 434] blk.33.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.866839294,"data":"[ 405/ 434] blk.33.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2600.866843816,"data":"[ 406/ 434] blk.33.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2601.377408824,"data":"[ 407/ 434] blk.33.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2602.648859875,"data":"[ 408/ 434] blk.33.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2602.64889289,"data":"[ 409/ 434] blk.33.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2603.819839419,"data":"[ 410/ 434] blk.33.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2603.819870091,"data":"[ 411/ 434] blk.34.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2603.819883671,"data":"[ 412/ 434] blk.34.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2603.819887646,"data":"[ 413/ 434] blk.34.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2604.074709235,"data":"[ 414/ 434] blk.34.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2604.074736967,"data":"[ 415/ 434] blk.34.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2604.280007868,"data":"[ 416/ 434] blk.34.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2604.280035734,"data":"[ 417/ 434] blk.34.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2604.280041536,"data":"[ 418/ 434] blk.34.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2604.789422155,"data":"[ 419/ 434] blk.34.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2605.90878382,"data":"[ 420/ 434] blk.34.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2605.908812608,"data":"[ 421/ 434] blk.34.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.076199585,"data":"[ 422/ 434] blk.34.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.076230311,"data":"[ 423/ 434] blk.35.attn_k.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.126972425,"data":"[ 424/ 434] blk.35.attn_k.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q4_K size = 1.00 MiB -\u003e 0.28 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.127010747,"data":"[ 425/ 434] blk.35.attn_norm.weight              - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.333203477,"data":"[ 426/ 434] blk.35.attn_output.weight            - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.333225436,"data":"[ 427/ 434] blk.35.attn_q.bias                   - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.538565455,"data":"[ 428/ 434] blk.35.attn_q.weight                 - [  2048,   2048,      1,      1], type =    f16, converting to    q4_K size = 8.00 MiB -\u003e 2.25 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.538585307,"data":"[ 429/ 434] blk.35.attn_v.bias                   - [   256,      1,      1,      1], type =    f32, size = 0.00 MiB\r\n"}
+,{"stream_name":"stdout","time":2607.591294821,"data":"[ 430/ 434] blk.35.attn_v.weight                 - [  2048,    256,      1,      1], type =    f16, converting to    q6_K size = 1.00 MiB -\u003e 0.41 MiB\r\n"}
+,{"stream_name":"stdout","time":2608.051075193,"data":"[ 431/ 434] blk.35.ffn_down.weight               - [ 11008,   2048,      1,      1], type =    f16, converting to    q6_K size = 43.00 MiB -\u003e 17.64 MiB\r\n"}
+,{"stream_name":"stdout","time":2609.218281491,"data":"[ 432/ 434] blk.35.ffn_gate.weight               - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2609.218311742,"data":"[ 433/ 434] blk.35.ffn_norm.weight               - [  2048,      1,      1,      1], type =    f32, size = 0.01 MiB\r\n"}
+,{"stream_name":"stdout","time":2610.388064582,"data":"[ 434/ 434] blk.35.ffn_up.weight                 - [  2048,  11008,      1,      1], type =    f16, converting to    q4_K size = 43.00 MiB -\u003e 12.09 MiB\r\n"}
+,{"stream_name":"stdout","time":2610.439341985,"data":"llama_model_quantize_impl: model size  =  5886.42 MiB (16.0013 BPW)\r\n"}
+,{"stream_name":"stdout","time":2610.439371063,"data":"llama_model_quantize_impl: quant size  =  1834.82 MiB ( 4.9876 BPW)\r\n"}
+,{"stream_name":"stdout","time":2610.529637075,"data":"\r\n"}
+,{"stream_name":"stdout","time":2610.529671372,"data":"llama_quantize: quantize time = 141156.28 ms\r\n"}
+,{"stream_name":"stdout","time":2610.529674973,"data":"llama_quantize:    total time = 141156.28 ms\r\n"}
+,{"stream_name":"stdout","time":2611.947404476,"data":"-rw-r--r-- 1 root root 1.8G Dec  8 14:18 dsa-tutor-dpo.Q4_K_M.gguf\r\n"}
+,{"stream_name":"stderr","time":2617.540360373,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2617.540393715,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2617.70940375,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2617.709443384,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2618.506148087,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2618.650489261,"data":"[NbConvertApp] Writing 233249 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2621.228265775,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2621.78301741,"data":"[NbConvertApp] Writing 489410 bytes to __results__.html\n"}
+]

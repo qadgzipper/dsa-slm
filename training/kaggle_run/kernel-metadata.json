@@ -1,0 +1,14 @@
+{
+  "id": "thirukkumaransv/dsa-granite-train",
+  "title": "dsa-granite-train",
+  "code_file": "train_granite_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["thirukkumaransv/dsa-tutor-data"],
+  "competition_sources": [],
+  "kernel_sources": []
+}

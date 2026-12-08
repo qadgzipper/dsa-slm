@@ -1,0 +1,16 @@
+{
+  "id": "thirukkumaransv/dsa-tutor-dpo",
+  "title": "dsa-tutor-dpo",
+  "code_file": "dpo_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "thirukkumaransv/dsa-slm-model", "thirukkumaransv/dsa-dpo-pairs"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}
