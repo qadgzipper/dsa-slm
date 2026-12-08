@@ -1,0 +1,13 @@
+{
+  "name": "DSA Tutor",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "hostRequirements": { "cpus": 4, "memory": "16gb" },
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "DSA Tutor app", "onAutoForward": "notify" },
+    "11434": { "label": "Ollama (internal)", "onAutoForward": "ignore" }
+  },
+  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "customizations": { "codespaces": { "openFiles": [".devcontainer/README.md"] } }
+}

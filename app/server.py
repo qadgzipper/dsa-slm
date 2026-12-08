@@ -14,6 +14,10 @@ from tutor import core, planner  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PORT = int(os.environ.get("PORT", 8000))
+HOST = os.environ.get("HOST", "127.0.0.1")          # 0.0.0.0 when hosted (e.g. Hugging Face Spaces)
+# Strict on your own computer; "None" when the app is shown inside another site's frame (Hugging Face page)
+SAMESITE = os.environ.get("COOKIE_SAMESITE", "Strict")
+COOKIE_FLAGS = f"HttpOnly; SameSite={SAMESITE}; Path=/" + ("; Secure; Partitioned" if SAMESITE.lower() == "none" else "")
 DB = os.environ.get("TUTOR_DB", os.path.join(HERE, "tutor.db"))
 SESSION_DAYS = 30
 LABEL = {"plan": "Planner · computed", "next": "Planner · computed", "progress": "Planner · computed",
@@ -116,7 +120,7 @@ class H(BaseHTTPRequestHandler):
         with db() as c:
             c.execute("INSERT INTO sessions VALUES (?, ?, ?)", (token_hash(tok), user_id, time.time()))
             u = c.execute("SELECT * FROM users WHERE id = ?", (user_id,)).fetchone()
-        cookie = f"sid={tok}; HttpOnly; SameSite=Strict; Path=/; Max-Age={SESSION_DAYS * 86400}"
+        cookie = f"sid={tok}; {COOKIE_FLAGS}; Max-Age={SESSION_DAYS * 86400}"
         self._send(200, {"user": user_json(u), **body}, headers=[("Set-Cookie", cookie)])
 
     def _own_chat(self, c, user, chat_id):
@@ -245,7 +249,7 @@ class H(BaseHTTPRequestHandler):
             if tok:
                 with db() as c:
                     c.execute("DELETE FROM sessions WHERE token_hash = ?", (token_hash(tok.value),))
-            return self._send(200, {"ok": True}, headers=[("Set-Cookie", "sid=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0")])
+            return self._send(200, {"ok": True}, headers=[("Set-Cookie", f"sid=; {COOKIE_FLAGS}; Max-Age=0")])
 
         if self.path in ("/api/plan", "/api/search"):
             u = self._user()
@@ -355,5 +359,5 @@ class H(BaseHTTPRequestHandler):
 
 if __name__ == "__main__":
     init_db()
-    print(f"DSA Tutor running at http://localhost:{PORT}  (Ctrl+C to stop)")
-    ThreadingHTTPServer(("127.0.0.1", PORT), H).serve_forever()
+    print(f"DSA Tutor running at http://localhost:{PORT}  (Ctrl+C to stop)", flush=True)
+    ThreadingHTTPServer((HOST, PORT), H).serve_forever()

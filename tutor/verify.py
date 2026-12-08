@@ -68,6 +68,24 @@ from itertools import *
 from bisect import *
 src = open(sys.argv[1]).read()
 case = json.loads(open(sys.argv[2]).read())
+# sandbox: from here on the solution may not touch files, the network or other programs
+import os as _os, sysconfig as _sc
+_ok = tuple(sorted({_os.path.realpath(p) for p in (_sc.get_paths().get(k) for k in ("stdlib", "platstdlib", "purelib", "platlib")) if p}))
+_BLOCK = ("socket.", "subprocess.", "os.system", "os.exec", "os.posix_spawn", "os.fork", "os.spawn", "os.kill", "os.remove",
+          "os.unlink", "os.rename", "os.rmdir", "os.mkdir", "os.listdir", "os.scandir", "os.chdir", "os.chmod", "os.chown",
+          "os.link", "os.symlink", "os.truncate", "os.putenv", "os.unsetenv", "shutil.", "ctypes.", "urllib.", "webbrowser.",
+          "pty.", "glob.", "sqlite3.", "mmap.")
+def _guard(ev, args):
+    if ev == "open":
+        path, mode, flags = (list(args) + [None, None, 0])[:3]
+        if isinstance(path, int):
+            return
+        writing = any(c in str(mode or "") for c in "wax+") or (mode is None and (flags or 0) & (_os.O_WRONLY | _os.O_RDWR | _os.O_CREAT))
+        if writing or not _os.path.realpath(str(path)).startswith(_ok):
+            raise PermissionError("file access is disabled in the code check")
+    elif ev.startswith(_BLOCK) or (ev == "import" and args and args[0] in ("ctypes", "_ctypes")):
+        raise PermissionError(ev + " is disabled in the code check")
+sys.addaudithook(_guard)
 g = {"__name__": "solution"}
 exec(compile("from typing import *\nimport collections, heapq, math, itertools, functools, bisect\nfrom collections import *\n" + src, "solution.py", "exec"), g)
 if "Solution" in g:
@@ -99,6 +117,18 @@ print(json.dumps({"result": res}, default=str))
 '''
 
 
+def _limits():
+    """CPU, memory and file-size caps for the solution process (Linux and macOS)."""
+    try:
+        import resource
+        resource.setrlimit(resource.RLIMIT_CPU, (6, 6))
+        resource.setrlimit(resource.RLIMIT_FSIZE, (1 << 20, 1 << 20))
+        if sys.platform.startswith("linux"):
+            resource.setrlimit(resource.RLIMIT_AS, (1 << 30, 1 << 30))
+    except Exception:
+        pass
+
+
 def run_case(code, case, timeout=5):
     with tempfile.TemporaryDirectory() as tmp:
         sp, cp, hp = (os.path.join(tmp, n) for n in ("solution.py", "case.json", "harness.py"))
@@ -107,7 +137,7 @@ def run_case(code, case, timeout=5):
         open(hp, "w").write(HARNESS)
         try:
             p = subprocess.run([sys.executable, "-I", hp, sp, cp], cwd=tmp, capture_output=True, text=True,
-                               timeout=timeout, env={"PATH": "/usr/bin:/bin"})
+                               timeout=timeout, env={"PATH": "/usr/bin:/bin"}, preexec_fn=_limits)
         except subprocess.TimeoutExpired:
             return {"ok": False, "error": f"took longer than {timeout}s"}
         try:

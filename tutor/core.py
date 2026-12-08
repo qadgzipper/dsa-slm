@@ -11,6 +11,13 @@ from .rag import Retriever
 from . import verify
 
 OLLAMA = "http://localhost:11434"
+import os as _os
+# Hosting knobs (defaults = laptop behaviour used in the benchmark). A CPU-only server sets smaller values
+# so the model has less text to read before it starts answering.
+NUM_CTX = int(_os.environ.get("TUTOR_NUM_CTX", 4096))
+NOTE_CHARS = int(_os.environ.get("TUTOR_NOTE_CHARS", 1400))
+HISTORY_MSGS = int(_os.environ.get("TUTOR_HISTORY", 4))
+NUM_PREDICT = int(_os.environ.get("TUTOR_NUM_PREDICT", 900))
 MODEL = "dsa-tutor-dpo"   # DPO-tuned fine-tune (37 -> 39/100 on held-out coding problems)
 BASE_SYSTEM = "You are a data structures tutor for placements and exams."
 
@@ -42,7 +49,7 @@ def route(question, profile=None):
 
 
 def chat(messages, model=MODEL, stream=False, options=None):
-    opts = {"temperature": 0.2, "num_ctx": 4096, "num_predict": 900, **(options or {})}
+    opts = {"temperature": 0.2, "num_ctx": NUM_CTX, "num_predict": NUM_PREDICT, **(options or {})}
     body = json.dumps({"model": model, "messages": messages, "stream": stream, "options": opts}).encode()
     req = urllib.request.Request(f"{OLLAMA}/api/chat", body, {"Content-Type": "application/json"})
     r = urllib.request.urlopen(req, timeout=900)
@@ -69,7 +76,7 @@ def retriever():
 
 
 def rag_messages(question, hits, system=BASE_SYSTEM):
-    notes = "\n\n".join(f"[{i}] ({h['source']})\n{h['text'][:1400]}" for i, h in enumerate(hits, 1))
+    notes = "\n\n".join(f"[{i}] ({h['source']})\n{h['text'][:NOTE_CHARS]}" for i, h in enumerate(hits, 1))
     user = (f"Course notes:\n{notes}\n\n"
             f"Using the course notes above where they help, answer the student's question clearly and concisely. "
             f"If the notes don't cover it, answer from your own knowledge.\n\nQuestion: {question}")
@@ -88,7 +95,7 @@ def answer(question, profile=None, history=None, stream=False, use_rag=True, mod
         return {"route": r, "text": planner.progress(p), "sources": ["Planner (computed from your profile)"]}
 
     system = planner.system_prompt(p) if p else BASE_SYSTEM
-    hist = [m for m in (history or []) if m.get("role") in ("user", "assistant")][-4:]
+    hist = [m for m in (history or []) if m.get("role") in ("user", "assistant")][-HISTORY_MSGS:] if HISTORY_MSGS else []
     if r == "concept" and use_rag:
         hits = retriever().search(question)
         msgs = rag_messages(question, hits, system) if hits else [{"role": "system", "content": system}, {"role": "user", "content": question}]
